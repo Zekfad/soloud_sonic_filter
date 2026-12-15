@@ -1,0 +1,15 @@
+include: package:zekfad_lints/lib.yaml
+analyzer:
+  errors:
+    unnecessary_async: ignore
+    diagnostic_describe_all_properties: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+    - '**/_legacy/**'
+    - '**.g.dart'

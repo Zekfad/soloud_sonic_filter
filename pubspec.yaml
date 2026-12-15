@@ -1,0 +1,17 @@
+name: soloud_sonic_filter
+description: Using Sonic to time stretch SoLoud playback preserving speech pitch.
+publish_to: none
+version: 0.1.0+0
+
+environment:
+  sdk: ^3.13.0-0
+
+dependencies:
+  code_assets: ^2.2.0
+  flutter_soloud: ^5.6.0
+  hooks: ^2.2.0
+  meta: ^1.18.0
+  native_toolchain_c: ^0.19.6
+
+dev_dependencies:
+  zekfad_lints: ^2.4.0
