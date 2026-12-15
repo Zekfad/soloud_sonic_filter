@@ -1,3 +1,0 @@
-[submodule "src/sonic"]
-	path = src/sonic
-	url = https://github.com/waywardgeek/sonic.git
